@@ -96,6 +96,13 @@ h2{font:800 clamp(34px,6vw,68px)/1.05 var(--hd);letter-spacing:-.03em;margin-bot
 .dpi{margin-top:44px;padding:44px 28px;border-radius:28px;border:1px solid var(--a);background:linear-gradient(160deg,var(--pn),var(--bg));box-shadow:0 30px 120px -40px var(--a)}
 .dpi h3{font:800 28px var(--hd);margin-bottom:8px}
 .dpi p{color:var(--mu);margin-bottom:28px}
+.old-versions{margin-top:20px}
+.old-versions summary{cursor:pointer;list-style:none}
+.old-versions summary::-webkit-details-marker{display:none}
+.old-versions summary::after{content:"▾";margin-left:.5em}
+.old-versions[open] summary::after{content:"▴"}
+.old-versions-links{display:flex;gap:14px;align-items:center;justify-content:center;flex-wrap:wrap;margin-top:14px}
+.old-versions-links>a:not(.btn){color:inherit;text-decoration:underline}
 footer{text-align:center;color:var(--mu);padding:30px 24px 50px;font-size:14px}
 
 @media(max-width:860px){section{padding:84px 20px}.cmp{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}.bento{grid-template-columns:1fr}.card.w{grid-column:auto}.c2{left:0}}
@@ -164,12 +171,19 @@ footer{text-align:center;color:var(--mu);padding:30px 24px 50px;font-size:14px}
   <p class="lead">Установщик для Windows. Приложение само запросит права администратора.</p>
   <a class="btn pri" href="#dp" id="go" style="font-size:20px;padding:20px 40px">Перейти к скачиванию</a>
   <div class="dp" id="dp"><div><div class="dpi">
-    <h3>Версия 1.1.1</h3>
-    <p>Выберите, как скачать.</p>
+    <h3>Текущая версия 1.1.2</h3>
+    <p>Установщик с ядром winws2, каналами стратегий и обновлённым автоподбором.</p>
     <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap">
-      <a class="btn pri" target="_blank" rel="noopener" href="https://github.com/511den/zapret-VER.511DEN-/releases/download/v1.1.1/51zapret-1.1.1-setup.exe">Скачать последнюю версию</a>
-      <a class="btn" target="_blank" rel="noopener" href="https://github.com/511den/zapret-VER.511DEN-/releases">Все версии и репозиторий</a>
+      <a class="btn pri" target="_blank" rel="noopener" href="https://github.com/511den/zapret-VER.511DEN-/releases/download/v1.1.2/51zapret-1.1.2-setup.exe">Скачать последнюю версию</a>
+      <a class="btn" target="_blank" rel="noopener" href="https://github.com/511den/zapret-VER.511DEN-/releases/tag/v1.1.2">Что нового</a>
     </div>
+    <details class="old-versions">
+      <summary class="btn">Старые версии</summary>
+      <div class="old-versions-links">
+        <a class="btn" target="_blank" rel="noopener" href="https://github.com/511den/zapret-VER.511DEN-/releases/download/v1.1.1/51zapret-1.1.1-setup.exe">Скачать 1.1.1</a>
+        <a href="https://github.com/511den/zapret-VER.511DEN-/releases/tag/v1.1.1">О релизе 1.1.1</a>
+      </div>
+    </details>
   </div></div></div>
 </section>
 
